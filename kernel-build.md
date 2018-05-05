@@ -6,6 +6,9 @@ $ cd works
 $ git clone https://kernel.googlesource.com/pub/scm/linux/kernel/git/next/linux-next
 ```
 ### vimrc
+- ~/.vimrc > 준환
+- /etc/vimrc : root > 현일
+
 ```
 set bg=dark
 set autoindent
