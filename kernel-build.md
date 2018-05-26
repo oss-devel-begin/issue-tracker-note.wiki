@@ -3,7 +3,7 @@
 ```bash
 $ mkdir works
 $ cd works
-$ git clone https://kernel.googlesource.com/pub/scm/linux/kernel/git/next/linux-next
+$ git clone https://kernel.googlesource.com/pub/scm/linux/kernel/git/gregkh/staging
 ```
 ### vimrc
 - ~/.vimrc > 준환
