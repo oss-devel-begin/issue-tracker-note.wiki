@@ -36,3 +36,7 @@ nmap <C-J> <C-W>j
 nmap <C-K> <C-W>k
 nmap <C-L> <C-W>l
 ```
+
+## git send email
+### links
+- https://coderwall.com/p/dp-gka/setting-up-git-send-email-with-gmail
